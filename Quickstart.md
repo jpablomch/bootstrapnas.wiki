@@ -2,12 +2,13 @@
 
 [Install ***NNCF***](https://github.com/openvinotoolkit/nncf#installation) 
 
-To run an example of super-network generation and sub-network search use the ```bootstrap_nas.py``` script located [here](https://github.com/openvinotoolkit/nncf/blob/develop/examples/experimental/torch/classification/bootstrap_nas.py): 
+To run an example of super-network generation and sub-network search use the ```bootstrap_nas.py``` script located [here](https://github.com/openvinotoolkit/nncf/blob/develop/examples/experimental/torch/classification/bootstrap_nas.py). 
 
 *The ```examples``` folder from the NNCF repository is not included when you install using a package manager. To run ```bootstrap_nas.py```, you will need to obtain this folder from the repository and add it to your path.
 
-*If you installed NNCF using a package manageer, the examples in the NNCF repo have some additional requirements (Torchvision, EfficientNet, MLFlow, Tensorboard, etc.), which are not installed with NNCF. You will need to install it: ```pip install torchvision efficientnet_pytorch tensorboard mlflow returns```
+*If you installed NNCF using a package manager, the examples in the NNCF repo might have some additional requirements (Torchvision, EfficientNet, MLFlow, Tensorboard, etc.), which are not installed with NNCF. You will need to install it: ```pip install torchvision efficientnet_pytorch tensorboard mlflow returns```
 
+Use the example in this repo to test training a super-network: 
 ```
 python bootstrap_nas.py -m train -c bootstrapnas_examples/config.json --data <path to your CIFAR10 dataset> --weights <path to weights for resnet-50 trained with CIFAR10>
 ```
