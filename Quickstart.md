@@ -1,5 +1,3 @@
-## Quickstart 
-
 [Install ***NNCF***](https://github.com/openvinotoolkit/nncf#installation) 
 
 To run an example of super-network generation and sub-network search use the ```bootstrap_nas.py``` script located [here](https://github.com/openvinotoolkit/nncf/blob/develop/examples/experimental/torch/classification/bootstrap_nas.py). 
