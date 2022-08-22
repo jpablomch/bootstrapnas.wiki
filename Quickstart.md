@@ -19,4 +19,17 @@ The output of running ```bootstrap_nas.py``` will be a sub-network configuration
 
 For a visualization of the search progression please use ```search_algo.visualize_search_progression()``` after the search has concluded. A PNG file will be generated. 
 
+### Expected Output Files after executing BootstrapNAS
+
+Several files are saved to your `log_dir` after the training has ended: 
+
+- `compressed_graph.{dot, png}`- Dot and PNG files that describe the wrapped NNCF model. 
+- `original_graph.dot` - Dot file that describes the original model. 
+- `config.json`- A copy of your original config file. 
+- `events.*`- Tensorboard logs.
+- `last_elasticity.pth`- Super-network's elasticity information. This file can be used when loading super-networks for searching or inspection.
+- `last_model_weights.pth`- Super-network's weights after training. 
+- `snapshot.tar.gz` - Copy of the code used for this run. 
+- `subnetwork_best.pth` - Dictionary with the configuration of the best sub-network. Best defined as a sub-network that performs in the Pareto front, and that deviates a maximum `acc_delta` from original model.
+- `supernet_{best, last}.pth` - Super-network weights at its best and last state. 
 
